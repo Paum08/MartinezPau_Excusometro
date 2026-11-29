@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
@@ -30,7 +30,7 @@
         <section id="que-hacemos">
             <h2>¿Que hacemos?</h2>
             <p>Analizamos excusas académicas mediante tecnologia poco fiable.</p>
-            <a href="paginas/expediente.html">Abrir Expediente</a>
+            <a href="paginas/expediente.html" class="boton-volver">Abrir Expediente</a>
             <ul>
                 <li>Se me borro solo</li>
                 <li>Se lo comio el perro</li>
@@ -53,7 +53,7 @@
         <section id="registro">
             <h2>Registrar una excusa</h2>
             <p>Introduce los datos del incidenta y evaluaremos la credibilidad del caso</p>
-            <form class="form-excusa" action="">
+            <form class="form-excusa" action="/paginas/recibida.html" method="post">
                 <div class="campo">
                     <label for="nombre">Nombre:</label>
                     <input id="nombre" type="text" required minlength="2" maxlength="15">
@@ -81,18 +81,18 @@
                         <input type="radio" name="categoria" value="tecnica" required>
                         Problema Tecnico.
                     </label>
-                     <label for="">
+                    <label for="">
                         <input type="radio" name="categoria" value="Organizacion" required>
                         Problema de Organizacion.
                     </label>
-                     <label for="">
+                    <label for="">
                         <input type="radio" name="categoria" value="misterio" required>
                         Problema inexplicable.
                     </label>
                 </fieldset>
                 <div class="campo campo-check">
                     <label for="">
-                        <input type="checkbox" name="declaracion" required> 
+                        <input type="checkbox" name="declaracion" required>
                         Confirmo que esta es mi version de los hechos
                     </label>
                 </div>
